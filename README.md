@@ -42,4 +42,4 @@ alu_ctrl[3:0]	Operation	Description	Flags Affected
 1000
 	SLT	Set Less Than Signed ((A < B) ? 1 : 0)	Z
 
-**author lohith venkat sai
+
